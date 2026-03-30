@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: order-1774850378-service
+  title: order-1774850378-service
+  annotations:
+    circleci.com/project-slug: github/trungnguyencode/order-1774850378-service
+    github.com/project-slug: trungnguyencode/order-1774850378-service
+    sonarqube.org/project-key: trungnguyencode_order-1774850378-service
+  tags:
+    - spring-boot
+    - java
+    - maven
+    - circleci
+    - renovate
+    - sonarqube
+spec:
+  type: service
+  owner: piotr.minkowski@gmail.com
+  lifecycle: experimental
